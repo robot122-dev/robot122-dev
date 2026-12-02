@@ -7,7 +7,7 @@
 
 **Frontend-разработчик.** Дорабатываю каталоги, конфигураторы и личные кабинеты. Работаю с Vue, Nuxt, JavaScript и TypeScript, связываю интерфейсы с API, обменом с 1С и CRM. Изменения проверяю на стенде по сценарию пользователя.
 
-[Портфолио](https://robot122-dev.github.io/portfolio-pages/) · [Архив рабочих кейсов](https://robot122-dev.github.io/portfolio-pages/work/) · [Telegram](https://t.me/blackblonde)
+[Портфолио](https://vadimandreevich.ru/) · [Архив рабочих кейсов](https://vadimandreevich.ru/work/) · [Telegram](https://t.me/blackblonde)
 
 ## Рабочие кейсы
 
@@ -16,9 +16,9 @@
   <img src="assets/case-results.gif" width="840" alt="Три кейса: размер HTML-ответа WordPress снизился с 215 до 36 КБ, медиана раскрытия описания составила 100 и 124 мс в двух вариантах, конфигуратор BAUMECH ведёт к заявке за пять шагов.">
 </picture>
 
-- [WordPress: размер HTML-ответа](https://robot122-dev.github.io/portfolio-pages/work/wordpress-performance/) — **215 → 36 КБ** после включения gzip в замере.
-- [Мобильная карточка товара](https://robot122-dev.github.io/portfolio-pages/work/mobile-details/) — медиана **100 мс** у текущей версии и **124 мс** у варианта без анимации на одном стенде. Сохранил текущую реализацию.
-- [Конфигуратор BAUMECH](https://robot122-dev.github.io/portfolio-pages/work/baumech-configurator/) — **5 шагов** от выбора совместимой техники до расчёта стоимости, PDF и заявки.
+- [WordPress: размер HTML-ответа](https://vadimandreevich.ru/work/wordpress-performance/) — **215 → 36 КБ** после включения gzip в замере.
+- [Мобильная карточка товара](https://vadimandreevich.ru/work/mobile-details/) — медиана **100 мс** у текущей версии и **124 мс** у варианта без анимации на одном стенде. Сохранил текущую реализацию.
+- [Конфигуратор BAUMECH](https://vadimandreevich.ru/work/baumech-configurator/) — **5 шагов** от выбора совместимой техники до расчёта стоимости, PDF и заявки.
 
 ## Открытые проекты
 
@@ -29,4 +29,4 @@
 
 ## Дизайн
 
-Работаю в Figma. В учебных проектах применял типографику, композицию и цвет. [Учебные работы](https://robot122-dev.github.io/portfolio-pages/experience/#design-projects-title) · [Оформление кинофестиваля на Behance](https://www.behance.net/gallery/172171381/oformlenie-dlja-kinofestivalja)
+Работаю в Figma. В учебных проектах применял типографику, композицию и цвет. [Учебные работы](https://vadimandreevich.ru/experience/#design-projects-title) · [Оформление кинофестиваля на Behance](https://www.behance.net/gallery/172171381/oformlenie-dlja-kinofestivalja)
